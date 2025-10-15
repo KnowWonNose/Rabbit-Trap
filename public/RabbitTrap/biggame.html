@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <!-- Added this meta tag 04/07/2018 -->
+        <meta name = "viewport" content = "user-scalable=no,width=device-width">
+        <link href = "biggame.css" rel = "stylesheet" type = "text/css">
+        <title>Rabbit Trap</title>
+
+    </head>
+
+    <body>
+        <div class="carrotcounter">
+
+            <p class="paddingbottom">Carrot Counter:</p>
+            <p id = carrotnumber></p>
+            <p>-----</p>
+            <p>20</p>
+            <p class="verticalspace">21?</p>
+
+        </div>
+
+        <canvas></canvas>
+
+        <div>
+                        
+            <p id="stopwatch">0:00:00</p> 
+            <button onclick="startStopwatch()">Start</button> 
+            <button onclick="stopStopwatch()">Stop</button> 
+            <button onclick="resetStopwatch()">Reset</button>
+            
+
+        </div>
+
+        <script type="module" src="main.js"> </script>
+
+    </body>
+
+</html>
+<!--
+
+
+ let files = ["controller.js", "display.js", "engine.js", "main.js", "game.js"]
+
+for (let index = 0; index < files.length; index ++) {
+
+    let script = document.createElement("script");
+    script.setAttribute("type", "text/javascript");
+    script.setAttribute("src", files[index]);
+    document.head.appendChild(script);
+}
+
+
+
+
+
+
+
+
+
+    -->

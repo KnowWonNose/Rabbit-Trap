@@ -1,0 +1,65 @@
+{
+
+
+    "carrots":[ [6,2,701], [8,3,702], [5,4.5,703], [7,5,704] ],
+
+    "doors" : [
+
+      { "x":-16, "y":-32, "width":16, "height":64, "upsidedown":false,
+        "destination_zone":"06", "destination_x":192, "destination_y":-1 },
+      
+      { "x":-16, "y":64, "width":16, "height":16, "upsidedown":false,
+        "destination_zone":"06", "destination_x":192, "destination_y":-1 },
+
+      { "x":16, "y":144, "width":16, "height":16, "upsidedown":false,
+        "destination_zone":"06", "destination_x":-1, "destination_y":0 },
+
+      { "x":192, "y":112, "width":16, "height":16, "upsidedown":false,
+        "destination_zone":"08", "destination_x":0, "destination_y":-1 },
+
+      
+      { "x":169, "y":-48, "width":16, "height":48, "upsidedown":false,
+        "destination_zone":"07", "destination_x":169, "destination_y":-1 },
+
+      { "x":48, "y":144, "width":16, "height":32, "upsidedown":false,
+        "destination_zone":"08", "destination_x":-1, "destination_y":0 },
+  
+
+
+        { "x":128, "y":60, "width":16, "height":16, "upsidedown":false,
+        "destination_zone":"07", "destination_x":96, "destination_y":0 },
+  
+      
+        { "x":105, "y":80, "width":16, "height":16, "upsidedown":false,
+        "destination_zone":"07", "destination_x":96, "destination_y":0}
+      
+
+
+    ],
+  
+    "columns":12,
+    "rows"   :9,
+  
+    "graphical_map":[31,39,31,39,31,39,31,39,31,11,31,11,
+                     39,31,12, 5, 5, 5, 5,13,39,11,39,11,
+                     13,39,11,39,31,39,31,11,31,11,31,11,
+                     21,31,11,31,12, 5,14,15,39,11,39,11,
+                     31,39,11,39,11,39,22,23, 5,21,31,11,
+                     13,31,11,31,11,31,11,31,39,31,39,11,
+                     38,39,11,39,11,39,20, 5, 5, 5, 5,21,
+                     10,31,11,31,11,31,39,31,39,31,39,31,
+                     30,39,11,39,20, 5, 5, 5, 5, 5, 5, 5],
+  
+    "collision_map":[2, 0, 0, 0, 0, 0, 0, 0, 0,11, 0, 8,
+                     0, 0, 9, 5, 5, 5, 5, 3, 0,10, 0, 8,
+                     3, 0,10, 0, 0, 0, 0,10, 0,10, 0, 8,
+                     6, 0,10, 0, 9, 5, 1, 2, 0,10, 0, 8,
+                     0, 0,10, 0,10, 0, 8, 2, 0,14, 0, 8,
+                     3, 0,10, 0,10, 0, 8, 0, 0, 0, 0, 8,
+                     2, 0,10, 0,10, 0,14, 5, 5, 5, 5, 4,
+                     2, 0,10, 0,10, 0, 0, 0, 0, 0, 0, 0,
+                     2, 0,10, 0, 8, 1, 1, 1, 1, 1, 1, 1],
+  
+    "id":"07"
+  
+  }
